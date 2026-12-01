@@ -12,12 +12,12 @@
 <!-- FIRMWARE_INFO_START -->
 | 项目 | 内容 |
 | --- | --- |
-| 固件版本 | `IPQ60XX-WIFI-YES-VIKINGYFY-owrt-26.11.30-03.24.38` |
-| 编译时间 | 26.11.30-03.24.38（UTC+8） |
+| 固件版本 | `IPQ60XX-WIFI-YES-VIKINGYFY-owrt-26.12.01-08.10.01` |
+| 编译时间 | 26.12.01-08.10.01（UTC+8） |
 | 编译配置 | `IPQ60XX-WIFI-YES` |
 | 目标平台 | `qualcommax` |
 | 内核版本 | 6.18.60 |
-| 源码 | [`VIKINGYFY/immortalwrt`](https://github.com/VIKINGYFY/immortalwrt.git) @ `5ec5813` |
+| 源码 | [`VIKINGYFY/immortalwrt`](https://github.com/VIKINGYFY/immortalwrt.git) @ `51af54a` |
 | 固件下载 | [Releases](https://github.com/MidnightShake/OpenWRT-CI/releases) |
 <!-- FIRMWARE_INFO_END -->
 
