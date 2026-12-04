@@ -12,8 +12,8 @@
 <!-- FIRMWARE_INFO_START -->
 | 项目 | 内容 |
 | --- | --- |
-| 固件版本 | `IPQ60XX-WIFI-YES-VIKINGYFY-owrt-26.12.03-21.35.30` |
-| 编译时间 | 26.12.03-21.35.30（UTC+8） |
+| 固件版本 | `IPQ60XX-WIFI-YES-VIKINGYFY-owrt-26.12.05-03.47.26` |
+| 编译时间 | 26.12.05-03.47.26（UTC+8） |
 | 编译配置 | `IPQ60XX-WIFI-YES` |
 | 目标平台 | `qualcommax` |
 | 内核版本 | 6.18.60 |
